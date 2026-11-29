@@ -26,54 +26,11 @@ Es importante mantener todos los archivos dentro de la misma carpeta para que el
 
 Al iniciar el programa se muestra el menú principal, desde donde el usuario puede acceder a las diferentes funciones:
 
-Opción
-
-Qué hace
-
-1. Iniciar recomendación
-
-Comienza el cuestionario para personalizar la música.
-
-2. Consultar historial
-
-Muestra las recomendaciones realizadas durante la sesión actual.
-
-3. Salir
-
-Finaliza la ejecución del programa.
-
-Para realizar una recomendación, el programa solicita los siguientes datos:
-
-Pregunta
-
-Opciones disponibles
-
-¿Cómo te sientes?
-
-Feliz, motivado o triste
-
-¿Qué género te gustaría escuchar?
-
-Pop, trap o sadcore
-
-¿Qué estás haciendo?
-
-Tarea, limpiando o descansando
-
-¿Qué prefieres escuchar?
-
-Cantar o relajarte
-
-¿Es de día o de noche?
-
-Día o noche
-
-Cada respuesta obtiene una cantidad de puntos de acuerdo con la opción seleccionada. Al finalizar el cuestionario, se suman los valores para determinar las canciones recomendadas.
-
-El programa también permite repetir el cuestionario y consultar el historial antes de salir.
-
-Importante: El historial se guarda temporalmente durante la ejecución del programa. Al iniciar una nueva ejecución, el archivo historial.txt se limpia para comenzar una sesión nueva. Por esta razón, las recomendaciones anteriores no se conservan al cerrar y volver a abrir el programa.
- 
+| Opción | Qué hace |
+|---|---|
+| 1. Iniciar recomendación | Comienza el cuestionario para personalizar la música. |
+| 2. Consultar historial | Muestra las recomendaciones realizadas durante la sesión actual. |
+| 3. Salir | Finaliza la ejecución del programa. |
 
 
 
