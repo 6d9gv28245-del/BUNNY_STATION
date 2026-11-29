@@ -60,6 +60,29 @@ El programa también permite repetir el cuestionario y consultar el historial an
 | `canciones.txt` | Contiene el catálogo de canciones organizado por puntuaciones y géneros musicales. |
 | `historial.txt` | Almacena temporalmente los datos de las recomendaciones realizadas durante la sesión. |
 
+### Funciones del módulo archivos.py
+
+| Función | Qué hace |
+|---|---|
+| `inicializar_historial()` | Abre el archivo `historial.txt` en modo escritura para borrar la información anterior al iniciar una nueva ejecución. |
+| `cargar_canciones()` | Lee el catálogo de `canciones.txt`, organiza las canciones por puntuación y género y devuelve dos estructuras de datos. |
+| `guardar_historial(nombre, emocion, genero, total)` | Registra el nombre, la emoción, el género y los puntos obtenidos por el usuario. |
+| `leer_historial()` | Lee el contenido de `historial.txt` y lo devuelve para poder mostrarlo en pantalla. |
+
+## Herramientas adicionales que usé
+
+| Herramienta | Qué hace | Para qué la usé |
+|---|---|---|
+| `from` | Permite importar elementos específicos de otro archivo de Python. | Obtener funciones o constantes de otros módulos del proyecto. |
+| `import` | Permite importar módulos de Python. | Utilizar herramientas de otros módulos. |
+| `.strip()` | Elimina espacios y saltos de línea al inicio y al final de un texto. | Limpiar cada línea del archivo antes de procesar su información. |
+| `.split()` | Separa un texto en diferentes partes utilizando un separador. | Dividir la información de las canciones para organizarla. |
+| `\n` | Representa un salto de línea. | Separar los datos al guardar la información en el historial. |
+| `continue` | Omite el resto de las instrucciones de una repetición y comienza la siguiente vuelta del ciclo. | Permitir que el programa continúe cuando se presenta una respuesta no válida. |
+| `.lower()` | Convierte todas las letras de un texto a minúsculas. | Facilitar la comparación de las respuestas del usuario sin importar las mayúsculas. |
+| `random.choice()` | Selecciona aleatoriamente un elemento de una lista. | Elegir canciones al momento de generar las recomendaciones. |
+
+
 
 
 
