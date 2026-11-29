@@ -1,4 +1,4 @@
-BUNNY-STATION
+BUNNY_STATION
 
 Tu música, tu momento 🎵
 
@@ -18,7 +18,7 @@ Instrucciones
 
 Descargar la carpeta completa del proyecto, abrir una terminal dentro de ella y ejecutar:
 
-python3 BUNNY-STATION.py
+python3 BUNNY_STATION.py
 
 En algunas computadoras el comando puede ser python en lugar de python3.
 
