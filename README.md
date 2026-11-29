@@ -14,16 +14,65 @@ De acuerdo con la puntuación obtenida, el programa muestra cinco canciones reco
 
 Además, BUNNY-STATION permite realizar diferentes recomendaciones durante una misma ejecución y consultar un historial con la información de las recomendaciones realizadas.
 
-Instrucciones: 
+Instrucciones
 
-Descargar todos los archivos en una misma carpeta (BUNNY-STATION.py, archivos.py, cuestionario.py, pantalla.py, constantes.py, canciones.txt y historial.txt) y correr en terminal con:
+Descargar la carpeta completa del proyecto, abrir una terminal dentro de ella y ejecutar:
 
-python BUNNY-STATION.py
-o abrir BUNNY-STATION.py en Thonny y dar botón de play.
+python3 BUNNY-STATION.py
 
-Responder a las preguntas que aparecen en pantalla, el programa ya trae sus instrucciones y no usa bibliotecas externas, solo las estándar de Python.
+En algunas computadoras el comando puede ser python en lugar de python3.
 
-gracias por visitar
+Es importante mantener todos los archivos dentro de la misma carpeta para que el programa pueda encontrar los módulos y los archivos de texto que necesita.
+
+Al iniciar el programa se muestra el menú principal, desde donde el usuario puede acceder a las diferentes funciones:
+
+Opción
+
+Qué hace
+
+1. Iniciar recomendación
+
+Comienza el cuestionario para personalizar la música.
+
+2. Consultar historial
+
+Muestra las recomendaciones realizadas durante la sesión actual.
+
+3. Salir
+
+Finaliza la ejecución del programa.
+
+Para realizar una recomendación, el programa solicita los siguientes datos:
+
+Pregunta
+
+Opciones disponibles
+
+¿Cómo te sientes?
+
+Feliz, motivado o triste
+
+¿Qué género te gustaría escuchar?
+
+Pop, trap o sadcore
+
+¿Qué estás haciendo?
+
+Tarea, limpiando o descansando
+
+¿Qué prefieres escuchar?
+
+Cantar o relajarte
+
+¿Es de día o de noche?
+
+Día o noche
+
+Cada respuesta obtiene una cantidad de puntos de acuerdo con la opción seleccionada. Al finalizar el cuestionario, se suman los valores para determinar las canciones recomendadas.
+
+El programa también permite repetir el cuestionario y consultar el historial antes de salir.
+
+Importante: El historial se guarda temporalmente durante la ejecución del programa. Al iniciar una nueva ejecución, el archivo historial.txt se limpia para comenzar una sesión nueva. Por esta razón, las recomendaciones anteriores no se conservan al cerrar y volver a abrir el programa.
  
 
 
