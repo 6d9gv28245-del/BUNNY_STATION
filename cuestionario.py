@@ -1,4 +1,4 @@
-# Proyecto BUNNY-STATION - cuestionario.py
+#cuestionario.py
 
 """
 Biblioteca cuestionario: contiene la funcion que hace las 5 preguntas
