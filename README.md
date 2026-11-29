@@ -1,13 +1,18 @@
 BUNNY-STATION
-Sistema de Recomendación Musical
 
-Cuántos de nosotros hemos puesto un reproductor de música en televisión, o nos hemos puesto nuestros audífonos, y al momento de elegir nuestra música, simplemente no sabemos qué elegir, o ninguna canción nos convence en ese momento?
+Tu música, tu momento 🎵
 
-Para lidiar con esto, me gustaría desarrollar un sistema de recomendación musical desarrollado en Python 3. 
-El programa está enfocado únicamente en las canciones del artista “Bad Bunny” y tiene como objetivo recomendar canciones al usuario de acuerdo a su estado de ánimo y sus preferencias.
-El programa hace una serie de 5 preguntas al usuario relacionas con como se siente, sus preferencias, la actividad que esta realizando en ese momento, que tipo de canción prefiere y si es de dia o de noche, cada respuesta tiene una puntuación asignada y después suma los puntos obtenidos y los compara con una lista de canciones para encontrar las recomendaciones correspondientes.
+Contexto
 
-Además, el programa cuenta con una sección que muestra canciones según el género seleccionado y permite guardar y consultar un historial de las recomendaciones realizadas durante su uso. al final, el usuario puede solicitar nuevas recomendaciones o terminar el programa.
+Muchas veces queremos escuchar música, pero no siempre sabemos qué canción va de acuerdo con nuestro estado de ánimo o con lo que estamos haciendo en ese momento. La música puede acompañarnos en diferentes situaciones, ya sea cuando estamos felices, motivados, tristes, realizando alguna actividad o simplemente queremos relajarnos.
+
+BUNNY-STATION es un recomendador musical inspirado en Bad Bunny que busca ofrecer una experiencia personalizada de acuerdo con las preferencias y el estado de ánimo del usuario.
+
+El programa realiza un cuestionario de cinco preguntas relacionadas con la emoción, el género musical, la actividad que está realizando el usuario, su preferencia entre cantar o relajarse y el horario del día. Cada respuesta tiene un valor de puntos que se suma para obtener un resultado final.
+
+De acuerdo con la puntuación obtenida, el programa muestra cinco canciones recomendadas de Bad Bunny. También presenta canciones relacionadas con el género musical seleccionado y un mensaje que corresponde al resultado.
+
+Además, BUNNY-STATION permite realizar diferentes recomendaciones durante una misma ejecución y consultar un historial con la información de las recomendaciones realizadas.
 
 Instrucciones: 
 
