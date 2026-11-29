@@ -1,4 +1,4 @@
-# Proyecto BUNNY-STATION - main.py
+# Proyecto BUNNY-STATION.py
 
 """
 Sistema de recomendación musical por consola BUNNY-STATION.
@@ -11,7 +11,7 @@ import archivos
 import pantalla
 import cuestionario
 
-# --------------- Programa Principal ---------------
+#Programa Principal
 pantalla.mostrar_banner()
 
 lista_canciones, canciones_genero = archivos.cargar_canciones()
