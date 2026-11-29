@@ -82,6 +82,46 @@ El programa también permite repetir el cuestionario y consultar el historial an
 | `.lower()` | Convierte todas las letras de un texto a minúsculas. | Facilitar la comparación de las respuestas del usuario sin importar las mayúsculas. |
 | `random.choice()` | Selecciona aleatoriamente un elemento de una lista. | Elegir canciones al momento de generar las recomendaciones. |
 
+## Funcionamiento de las puntuaciones
+
+El sistema utiliza cinco categorías para obtener una puntuación final. Cada respuesta tiene un valor asignado:
+
+| Categoría | Respuesta | Puntos |
+|---|---|---:|
+| Emoción | Feliz | 10 |
+| Emoción | Motivado | 20 |
+| Emoción | Triste | 30 |
+| Género | Pop | 10 |
+| Género | Trap | 20 |
+| Género | Sadcore | 30 |
+| Actividad | Tarea | 10 |
+| Actividad | Limpiando | 20 |
+| Actividad | Descansando | 30 |
+| Preferencia | Cantar | 10 |
+| Preferencia | Relajarme | 20 |
+| Horario | Día | 10 |
+| Horario | Noche | 20 |
+
+La puntuación final se obtiene sumando los puntos de las cinco respuestas.
+
+El resultado puede ir desde 50 hasta 130 puntos, aumentando de 10 en 10. Cada puntuación corresponde a una lista de cinco canciones almacenada en `canciones.txt`.
+
+## Herramientas utilizadas
+
+- **Python:** Lenguaje de programación utilizado para desarrollar el proyecto.
+- **Thonny:** Entorno de desarrollo utilizado para escribir, ejecutar y probar el código.
+- **GitHub:** Plataforma utilizada para almacenar y organizar los archivos del proyecto.
+
+El programa utiliza herramientas propias de Python y archivos de texto para almacenar la información. No requiere instalar bibliotecas externas.
+
+## Objetivo del proyecto
+
+BUNNY-STATION tiene como objetivo desarrollar un sistema de recomendaciones musicales que combine las preferencias del usuario con diferentes situaciones y estados de ánimo.
+
+Durante su desarrollo se aplicaron conceptos de programación como funciones, parámetros, ciclos, condicionales, listas, diccionarios, módulos y manejo de archivos de texto.
+
+El proyecto también busca demostrar la importancia de organizar el código en diferentes módulos, utilizar funciones reutilizables y trabajar con información almacenada en archivos externos.
+
 
 
 
