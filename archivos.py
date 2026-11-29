@@ -1,4 +1,4 @@
-# Proyecto BUNNY-STATION - archivos.py
+#archivos.py
 
 """
 Modulo archivos: carga el catalogo de canciones desde canciones.txt y
