@@ -1,4 +1,4 @@
-# Proyecto BUNNY-STATION - constantes.py
+#constantes.py
 
 """
 Biblioteca constantes: guarda los nombres de los archivos de texto
