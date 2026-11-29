@@ -32,6 +32,33 @@ Al iniciar el programa se muestra el menú principal, desde donde el usuario pue
 | 2. Consultar historial | Muestra las recomendaciones realizadas durante la sesión actual. |
 | 3. Salir | Finaliza la ejecución del programa. |
 
+Para realizar una recomendación, el programa solicita los siguientes datos:
+
+| Pregunta | Opciones disponibles |
+|---|---|
+| ¿Cómo te sientes? | Feliz, motivado o triste |
+| ¿Qué género te gustaría escuchar? | Pop, trap o sadcore |
+| ¿Qué estás haciendo? | Tarea, limpiando o descansando |
+| ¿Qué prefieres escuchar? | Cantar o relajarte |
+| ¿Es de día o de noche? | Día o noche |
+
+Cada respuesta obtiene una cantidad de puntos de acuerdo con la opción seleccionada. Al finalizar el cuestionario, se suman los valores para determinar las canciones recomendadas.
+
+El programa también permite repetir el cuestionario y consultar el historial antes de salir.
+
+**Importante:** El historial se guarda temporalmente durante la ejecución del programa. Al iniciar una nueva ejecución, el archivo `historial.txt` se limpia para comenzar una sesión nueva. Por esta razón, las recomendaciones anteriores no se conservan al cerrar y volver a abrir el programa.
+
+## Estructura del proyecto
+
+| Archivo | Contenido |
+|---|---|
+| `BUNNY-STATION.py` | Programa principal. Coordina el funcionamiento de los diferentes módulos y la ejecución del programa. |
+| `archivos.py` | Contiene las funciones para inicializar, cargar, guardar y leer información de los archivos de texto. |
+| `constantes.py` | Contiene las constantes compartidas que utiliza el proyecto, como los nombres de los archivos. |
+| `cuestionario.py` | Contiene la lógica del cuestionario y la obtención de las respuestas y puntuaciones del usuario. |
+| `pantalla.py` | Se encarga de mostrar los menús, mensajes y resultados en pantalla. |
+| `canciones.txt` | Contiene el catálogo de canciones organizado por puntuaciones y géneros musicales. |
+| `historial.txt` | Almacena temporalmente los datos de las recomendaciones realizadas durante la sesión. |
 
 
 
