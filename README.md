@@ -122,6 +122,14 @@ Durante su desarrollo se aplicaron conceptos de programación como funciones, pa
 
 El proyecto también busca demostrar la importancia de organizar el código en diferentes módulos, utilizar funciones reutilizables y trabajar con información almacenada en archivos externos.
 
+##Referencias
+random —Generar números pseudoaleatorios — documentación de Python - 3.9.25. (s. f.). https://docs.python.org/es/3.9/library/random.html
+
+Input and output. (s. f.). Python Documentation. https://docs.python.org/es/3/tutorial/inputoutput.html
+
+El sistema de importación. (s. f.). Python Documentation. https://docs.python.org/es/3/reference/import.html
+
+Continue en Python. (s. f.). El Libro de Python. https://ellibrodepython.com/continue-python
 
 
 
