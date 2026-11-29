@@ -1,4 +1,4 @@
-# Proyecto BUNNY-STATION - pantalla.py
+#pantalla.py
 
 """
 Biblioteca pantalla: funciones que muestran en consola los menus,
