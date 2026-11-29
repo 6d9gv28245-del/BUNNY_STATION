@@ -1,4 +1,4 @@
-# Proyecto BUNNY-STATION.py
+# Proyecto BUNNY_STATION.py
 
 """
 Sistema de recomendación musical por consola BUNNY-STATION.
@@ -11,7 +11,7 @@ import archivos
 import pantalla
 import cuestionario
 
-#Programa Principal
+# Programa Principal
 pantalla.mostrar_banner()
 
 lista_canciones, canciones_genero = archivos.cargar_canciones()
@@ -51,7 +51,7 @@ while opcion != "3":
                 pantalla.mostrar_mensaje(total)
                 archivos.guardar_historial(nombre, emocion, genero, total)
 
-                continuar = input("quieres otra recomndación? (si/no): ")
+                continuar = input("quieres otra recomendación? (si/no): ")
                 continuar = continuar.lower().strip()
 
             print()
